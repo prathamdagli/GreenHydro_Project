@@ -1,0 +1,24 @@
+Solar Irradiance: 5.2 kWh/m2
+Temperature: 25.5 C
+Wind Speed: 3.2 m/s
+Cloud Cover: 15 pct
+Energy Input: 1000 kW
+Plant Capacity: 850 kg/day
+Location: California
+
+Solar Irradiance: 4.8 kWh/m2
+Temperature: 28.1 C
+Wind Speed: 2.8 m/s
+Cloud Cover: 25 pct
+Energy Input: 950 kW
+Plant Capacity: 780 kg/day
+Location: Texas
+
+Solar Irradiance: 6.1 kWh/m2
+Temperature: 22.3 C
+Wind Speed: 4.1 m/s
+Cloud Cover: 10 pct
+Energy Input: 1100 kW
+Plant Capacity: 920 kg/day
+Location: Arizona
+
